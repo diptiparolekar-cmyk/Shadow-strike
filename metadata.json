@@ -1,0 +1,6 @@
+{
+  "name": "Operation Shadow Strike",
+  "description": "A cross-platform horizontal 3D multiplayer military shooter with always-on auto-fire, private 6-character rooms, 19 weapons, 6 operators, 6 maps, skins, missions, and a 50-tier Battle Pass.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
